@@ -10,7 +10,7 @@ Use the current product from the official source. Check its device requirements 
 
 ## Steps
 
-1. Install LingoVela from Google Play on Android (https://play.google.com/store/apps/details?id=com.artesoft.lingovela). The iPhone and iPad version is in App Store review.
+1. Install LingoVela from Google Play on Android (https://play.google.com/store/apps/details?id=com.artesoft.lingovela). The iPhone and iPad version is live on the Apple App Store (https://apps.apple.com/app/id6821890481).
 
 2. When a supported build is available, confirm the device/OS requirements and activate the required subscription while online.
 

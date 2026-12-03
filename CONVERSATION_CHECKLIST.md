@@ -4,7 +4,7 @@ This is an operational check, not a performance benchmark or an approval certifi
 
 ## Availability first
 
-LingoVela is available on Google Play for Android 8.0+ phones and tablets (since 20 November 2026). The iPhone and iPad version (iOS 26+) is in App Store review and not yet downloadable. Confirm your installed build supports the mode you need before planning a trip around it.
+LingoVela is available on Google Play for Android 8.0+ phones and tablets (since 20 November 2026). The iPhone and iPad version (iOS 26+) is live on the Apple App Store (https://apps.apple.com/app/id6821890481). Confirm your installed build supports the mode you need before planning a trip around it.
 
 ## Mode and access
 

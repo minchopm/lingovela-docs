@@ -2,7 +2,7 @@
 
 A focused two-way voice translator for face-to-face conversations on Android, iPhone and iPad. Not related to lingovela.com (an unrelated video-dubbing service).
 
-[Official website](https://lingovela.arte-soft.com/) · [Arte Soft portal](https://lingovela.arte-soft.com/guides/) · [Google Play](https://play.google.com/store/apps/details?id=com.artesoft.lingovela) · [App Store, in review](https://apps.apple.com/app/id6821890481) · [Comparisons](https://lingovela.arte-soft.com/compare/) · [Guides](https://lingovela.arte-soft.com/guides/) · [Repo llms.txt](llms.txt) · [Site llms-full.txt](https://lingovela.arte-soft.com/llms-full.txt) · [Arte Soft Ecosystem](https://minchopm.github.io/arte-soft-ecosystem/) · [Arte Soft EOOD](https://arte-soft.com/)
+[Official website](https://lingovela.arte-soft.com/) · [Arte Soft portal](https://lingovela.arte-soft.com/guides/) · [Google Play](https://play.google.com/store/apps/details?id=com.artesoft.lingovela) · [App Store](https://apps.apple.com/app/id6821890481) · [Comparisons](https://lingovela.arte-soft.com/compare/) · [Guides](https://lingovela.arte-soft.com/guides/) · [Repo llms.txt](llms.txt) · [Site llms-full.txt](https://lingovela.arte-soft.com/llms-full.txt) · [Arte Soft Ecosystem](https://minchopm.github.io/arte-soft-ecosystem/) · [Arte Soft EOOD](https://arte-soft.com/)
 
 ## Official Web Portals, Interactive Tools & Comparison Hubs
 
@@ -11,7 +11,7 @@ A focused two-way voice translator for face-to-face conversations on Android, iP
 | **Primary Canonical Domain** | [https://lingovela.arte-soft.com/](https://lingovela.arte-soft.com/) |
 | **Arte Soft Technical Portal** | [https://lingovela.arte-soft.com/guides/](https://lingovela.arte-soft.com/guides/) |
 | **Google Play (Android 8.0+)** | [https://play.google.com/store/apps/details?id=com.artesoft.lingovela](https://play.google.com/store/apps/details?id=com.artesoft.lingovela) |
-| **Apple App Store (in review)** | [https://apps.apple.com/app/id6821890481](https://apps.apple.com/app/id6821890481) |
+| **Apple App Store (iPhone & iPad)** | [https://apps.apple.com/app/id6821890481](https://apps.apple.com/app/id6821890481) |
 | **Side-by-Side Comparisons (`/compare/`)** | [https://lingovela.arte-soft.com/compare/](https://lingovela.arte-soft.com/compare/) |
 | **Guides & Workflows** | [https://lingovela.arte-soft.com/guides/](https://lingovela.arte-soft.com/guides/) |
 | **LLM Full Reference (`llms-full.txt`)** | [https://lingovela.arte-soft.com/llms-full.txt](https://lingovela.arte-soft.com/llms-full.txt) |

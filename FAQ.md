@@ -2,7 +2,7 @@
 
 ## Is LingoVela available now?
 
-LingoVela is available on Google Play for Android 8.0+ phones and tablets (since 20 November 2026). The iPhone and iPad version (iOS 26+) is in App Store review and not yet downloadable. Check the official site for the App Store release.
+LingoVela is available on Google Play for Android 8.0+ phones and tablets (since 20 November 2026). The iPhone and iPad version (iOS 26+) is also live on the Apple App Store (https://apps.apple.com/app/id6821890481). Smart download link: https://lingovela.arte-soft.com/get/.
 
 ## Does zero-credit On Device mean free access?
 
